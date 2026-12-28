@@ -31,8 +31,6 @@ Utilization comes from AMD Vivado 2026.1 out-of-context synthesis for the Xilinx
 | `alu` | 432 | 0 | 146.6 MHz |
 | `regfile` | 608 | 992 | 285.5 MHz |
 
-`fmax.sh` places and routes each module in a registered-boundary harness, and `vivado/fmax.tcl` drives the same harnesses to reproduce the frequencies above.
-
 ## Building and running
 
 ```
