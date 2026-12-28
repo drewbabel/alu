@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/drewbabel/alu/actions/workflows/ci.yml/badge.svg)](https://github.com/drewbabel/alu/actions/workflows/ci.yml)
 
-A configurable RV32I arithmetic and logic unit and register file in SystemVerilog, with:
+A configurable RV32I arithmetic and logic unit and register file, with:
 
 - Combinational add, subtract, logical, and shift operations from two operands and an operation select.
 - Zero, signed less-than, and unsigned less-than flags for the branch instructions.
