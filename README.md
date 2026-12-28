@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/drewbabel/alu/actions/workflows/ci.yml/badge.svg)](https://github.com/drewbabel/alu/actions/workflows/ci.yml)
 
-A configurable RV32I arithmetic and logic unit and register file in SystemVerilog, with:
+A configurable RV32I arithmetic and logic unit and register file, with:
 
 - Combinational add, subtract, logical, and shift operations from two operands and an operation select.
 - Zero, signed less-than, and unsigned less-than flags for the branch instructions.
@@ -39,8 +39,9 @@ Utilization comes from AMD Vivado 2026.1 out-of-context synthesis for the Xilinx
 make MOD=alu                # run a module's testbench
 make wave MOD=alu           # run the testbench and open the waveform in Surfer
 make formal MOD=alu         # run the module's SymbiYosys proof
+make formal wave MOD=alu    # run the proof and open the waveform if it fails
+make formal view MOD=alu    # open a past formal waveform in Surfer
 make trace MOD=alu          # print a formal counterexample as text
-make view-formal MOD=alu    # open a formal waveform in Surfer
 ./fmax.sh alu tt_alu clk    # fmax and utilization
 ```
 
